@@ -1,0 +1,38 @@
+<annotation>
+	<folder>NWPU VHR-10.v2</folder>
+	<filename>000842.jpg</filename>
+	<source>
+		<database>NWPU VHR-10.v2</database>
+		<annotation>NWPU VHR-10.v2</annotation>
+	</source>
+	<size>
+		<width>400</width>
+		<height>400</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>baseball</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>131</xmin>
+			<ymin>311</ymin>
+			<xmax>227</xmax>
+			<ymax>394</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>groundtrackfield</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>132</xmin>
+			<ymin>6</ymin>
+			<xmax>301</xmax>
+			<ymax>302</ymax>
+		</bndbox>
+	</object>
+</annotation>

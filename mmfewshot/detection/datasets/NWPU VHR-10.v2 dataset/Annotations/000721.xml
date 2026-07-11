@@ -1,0 +1,38 @@
+<annotation>
+	<folder>NWPU VHR-10.v2</folder>
+	<filename>000721.jpg</filename>
+	<source>
+		<database>NWPU VHR-10.v2</database>
+		<annotation>NWPU VHR-10.v2</annotation>
+	</source>
+	<size>
+		<width>400</width>
+		<height>400</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>vehicle</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1</xmin>
+			<ymin>146</ymin>
+			<xmax>50</xmax>
+			<ymax>205</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>vehicle</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>98</xmin>
+			<ymin>221</ymin>
+			<xmax>157</xmax>
+			<ymax>294</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,26 @@
+<annotation>
+	<folder>NWPU VHR-10.v2</folder>
+	<filename>000354.jpg</filename>
+	<source>
+		<database>NWPU VHR-10.v2</database>
+		<annotation>NWPU VHR-10.v2</annotation>
+	</source>
+	<size>
+		<width>400</width>
+		<height>400</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>bridge</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>184</xmin>
+			<ymin>153</ymin>
+			<xmax>318</xmax>
+			<ymax>294</ymax>
+		</bndbox>
+	</object>
+</annotation>
